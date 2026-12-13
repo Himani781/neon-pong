@@ -4,7 +4,13 @@ A small, self-contained Pong game that runs in your browser. No build tools or d
 
 ## Play
 
-Open `index.html` in a modern web browser and select **Start game**.
+<p>
+  <a href="https://himani781.github.io/neon-pong/">
+    <strong>Play Neon Pong</strong>
+  </a>
+</p>
+
+Select **Start game** on the game page.
 
 - Move your paddle with **W / S** or **↑ / ↓**.
 - Move the paddle with your mouse or touch by moving over the court.
